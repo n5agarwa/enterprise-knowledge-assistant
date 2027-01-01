@@ -1,0 +1,6 @@
+[
+  {"question": "How soon must security incidents be reported?", "expected_source": "handbook.md"},
+  {"question": "How many remote work days are permitted?", "expected_source": "handbook.md"},
+  {"question": "When do expense reimbursement requests need to be submitted?", "expected_source": "handbook.md"},
+  {"question": "How long are internal support tickets retained?", "expected_source": "handbook.md"}
+]
